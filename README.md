@@ -97,7 +97,7 @@ Defaults to `device_class: problem` and `entity_category: diagnostic`.
 - One or two reed sensors to detect the fully-open and/or fully-closed states. If using a single reed sensor, it can be placed in either fully-open or fully-closed positions.
 - Optional two 10kΩ resistors to detect the obstruction sensor.
 
-## Credits
+## Credits 
 
 - Adopted from [Endstop Cover](https://esphome.io/components/cover/endstop) and [Time Based Cover](https://esphome.io/components/cover/time_based).
 - The circuit for the obstruction sensor is from [rat-ratgdo](https://github.com/Kaldek/rat-ratgdo).
